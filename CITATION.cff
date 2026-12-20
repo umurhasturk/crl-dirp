@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+title: "CRL-DIRP: Constrained Reinforcement Learning for the Dynamic Inventory Routing Problem"
+message: "If you use this software in your research, please cite the accompanying paper."
+type: software
+authors:
+  - family-names: Hasturk
+    given-names: Umur
+    orcid: "https://orcid.org/0000-0002-5941-6831"
+  - family-names: Schrotenboer
+    given-names: Albert H.
+  - family-names: Roodbergen
+    given-names: Kees Jan
+  - family-names: Ursavas
+    given-names: Evrim
+license: MIT
+preferred-citation:
+  type: article
+  title: "Constrained reinforcement learning for the dynamic inventory routing problem under stochastic supply and demand"
+  authors:
+    - family-names: Hasturk
+      given-names: Umur
+      orcid: "https://orcid.org/0000-0002-5941-6831"
+    - family-names: Schrotenboer
+      given-names: Albert H.
+    - family-names: Roodbergen
+      given-names: Kees Jan
+    - family-names: Ursavas
+      given-names: Evrim
+  journal: "Transportation Research Part E: Logistics and Transportation Review"
+  volume: 216
+  start: 105207
+  year: 2026
+  doi: "10.1016/j.tre.2026.105207"

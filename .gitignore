@@ -1,0 +1,26 @@
+# Raw Drive import (temporary staging, never commit)
+_raw_import/
+DIRP_yedek/
+
+# Build artifacts
+build/
+cmake-build-*/
+*.o
+*.obj
+*.exe
+*.out
+
+# Licenses & local secrets
+*.lic
+gurobi.lic
+
+# OS / IDE clutter
+.DS_Store
+.vscode/ipch/
+.vs/
+*.user
+*.suo
+*.log
+
+# Local internal notes
+ROADMAP.md
